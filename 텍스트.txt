@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>이성석의 꿈나라</title>
+  <style>
+    body { background:black; color:lime; text-align:center; margin-top:20%; font-family:Courier; }
+    h1 { font-size:3em; animation:blink 1s step-start infinite; }
+    @keyframes blink { 50% { opacity:0; } }
+  </style>
+  <meta http-equiv="refresh" content="3; url='https://www.naver.com'">
+</head>
+<body>
+  <h1>🌌 여기는 이성석의 꿈나라입니다 🌌</h1>
+  <p>잠시 후 다른 세계로 이동합니다...</p>
+</body>
+</html>
